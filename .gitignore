@@ -1,19 +1,23 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-.kotlin
+# From repository root: D:\Development\BCU\BCD\practical-01
+Set-Content -Path .gitignore -Value @'
+# Maven build output
+/target/
+/out/
+/build/
+/classes/
+/generated-sources/
 
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
+# Keep Maven wrapper jar, ignore other wrapper files
+/.mvn/wrapper/*
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEA / JetBrains
+/.idea/
+/*.iml
 *.iws
-*.iml
 *.ipr
 
-### Eclipse ###
+# Eclipse
 .apt_generated
 .classpath
 .factorypath
@@ -22,18 +26,27 @@ target/
 .springBeans
 .sts4-cache
 
-### NetBeans ###
+# NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
+# VS Code
 .vscode/
 
-### Mac OS ###
+# OS files
 .DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Others commonly generated
+*.class
+*.jar
+*.war
+*.ear
+'@ -Encoding UTF8
